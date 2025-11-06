@@ -1,0 +1,29 @@
+<div class="container">
+    <text class="title">Fasting App</text>
+
+<!-- show subtitle when not running -->
+    <text class="subtitle" if="{{showSubtitle}}">Choose Your Fasting Plan</text>
+
+<!-- show live remaining time when running -->
+    <text class="remain" if="{{showRemain}}">{{remainingText}}</text>
+
+    <div class="box">
+    <!-- WATER (cups) — visible only when running -->
+        <div class="water-row" if="{{isRunning}}">
+            <input type="button" class="btn water-btn" value="-" @click="addCup(-1)" />
+            <text class="water-label-inline">Water: {{waterCups}} / {{waterGoalCups}} cups</text>
+            <input type="button" class="btn water-btn" value="+" @click="addCup(1)" />
+        </div>
+
+    <!-- RUNNING VIEW: plan + reset -->
+        <text class="plan" if="{{isRunning}}">Plan: {{runningHours}}/{{24 - runningHours}}</text>
+        <input type="button" class="btn reset-btn" value="Reset" @click="resetFromIndex" if="{{isRunning}}" />
+        <input type="button" class="btn run-stats-btn" value="Stats" @click="openStats" if="{{isRunning}}" />
+
+    <!-- DEFAULT VIEW: plan buttons + stats -->
+        <input type="button" class="btn" value="16/8 Plan" @click="goSession(16)" if="{{!isRunning}}" />
+        <input type="button" class="btn" value="18/6 Plan" @click="goSession(18)" if="{{!isRunning}}" />
+        <input type="button" class="btn" value="20/4 Plan" @click="goSession(20)" if="{{!isRunning}}" />
+        <input type="button" class="btn" value="Stats"     @click="openStats"    if="{{!isRunning}}" />
+    </div>
+</div>

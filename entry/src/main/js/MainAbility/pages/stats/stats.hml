@@ -1,0 +1,15 @@
+<!-- pages/stats/stats.hml -->
+<div class="container">
+    <text class="title">Stats</text>
+
+    <div class="box">
+
+        <text class="line" if="{{isRunning}}">Current Plan: {{runningHours}}h</text>
+
+        <text class="line">Completed 16/8: {{completed16}}</text>
+        <text class="line">Completed 18/6: {{completed18}}</text>
+        <text class="line">Completed 20/4: {{completed20}}</text>
+
+        <input type="button" class="btn" value="Back" @click="goBack" />
+    </div>
+</div>

@@ -1,0 +1,16 @@
+<div class="container">
+    <text class="title">Fasting App</text>
+
+    <text class="plan">Plan: {{selectedHours}}/{{24 - selectedHours}}</text>
+    <text class="remain">{{remainingText}}</text>
+
+    <div class="box">
+    <!-- Start / Stop toggle -->
+        <input type="button" class="btn" value="Start" @click="start" if="{{!isRunning}}" />
+        <input type="button" class="btn" value="Stop"  @click="stop"  if="{{isRunning}}" />
+    </div>
+
+    <div class="footer">
+        <input type="button" class="btn back-btn" value="Back" @click="goBack" />
+    </div>
+</div>
