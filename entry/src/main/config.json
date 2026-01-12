@@ -1,7 +1,7 @@
 {
   "app": {
-    "bundleName": "com.example.litefastingapp",
-    "vendor": "example",
+    "bundleName": "com.hmosdemos.lite_wearable.fastingapp",
+    "vendor": "hmosdemos",
     "version": {
       "code": 1000000,
       "name": "1.0.0"

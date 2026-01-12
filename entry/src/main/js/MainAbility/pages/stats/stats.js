@@ -1,10 +1,14 @@
 // pages/stats/stats.js
-import router from '@system.router'
+import router from '@ohos.router'
 import state from '../common/state'
 
-function pad(n){ return n < 10 ? '0' + n : '' + n }
+function pad(n) {
+    return n < 10 ? `0${n}` : `${n}`;
+}
 function formatHMS(ms){
-    if (ms < 0) ms = 0
+    if (ms < 0) {
+        ms = 0
+    }
     const t = Math.floor(ms / 1000)
     const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = t % 60
     return `${pad(h)}:${pad(m)}:${pad(s)}`

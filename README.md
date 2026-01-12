@@ -14,8 +14,8 @@
 
 Intermittent fasting control with water tracker
 
-# Technology Stack
-**Languages**: ArkTS, ArkUI  
+# Tech Stack
+**Languages**: HarmonyOS Markup Language, CSS, Javascript
 **Frameworks**: HarmonyOS SDK 5.0.0(12)
 **Tools**: DevEco Studio 6.0.0  
 **Libraries/Kits**:
